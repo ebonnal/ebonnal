@@ -1,4 +1,4 @@
-### activity tracker
+### external activity summary
 
 - cpython: [`concurrent.futures.Executor.map` with `buffersize` should yield from buffer and raise after executor shutdown](https://github.com/python/cpython/issues/146392)
 
