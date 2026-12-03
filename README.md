@@ -1,6 +1,6 @@
 ### external activity
 
-- cpython: [`concurrent.futures.Executor.map` with `buffersize` should yield from buffer and raise after executor shutdown](https://github.com/python/cpython/issues/146392)
+- cpython: [`concurrent.futures.Executor.map` with `buffersize` after shutdown should yield buffered results and raise](https://github.com/python/cpython/issues/146392)
 
 - cpython: [gh-131466: `concurrent.futures.Executor.map`: avoid temporarily exceeding `buffersize` while collecting the next result](https://github.com/python/cpython/pull/131467)
 
